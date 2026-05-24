@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About of CSS</title>
+</head>
+<body>
+   <header style="display: flex; flex-direction: column; align-items: center; justify-items: center;color: deeppink; font-size: larger; font-style: italic;">
+    <h1><u>All About CSS</u></h1> 
+    </header>
+    <hr>
+    <main>
+    <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>CSS for Beginners</u></p>
+    </section>
+    <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <p><b>What is CSS? :</b> CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation of a document written in HTML or XML. It controls the layout, colors, and fonts of web pages.<br>
+        <ul>
+            <li>CSS is used to define the visual style of web pages</li>
+            <li>CSS separates content from presentation</li>
+            <li>CSS allows for consistent styling across multiple pages</li>
+            <li>It controls how HTML elements look on a web page: colors, fonts, spacing, layout, and more.</li>
+            <li>CSS can be applied inline, embedded in the head of an HTML document, or linked as an external stylesheet.</li>
+            <li>HTML is structure/content; CSS is presentation/style.</li>
+            <li>CSS is essential for creating visually appealing and responsive websites.</li>
+        </ul>
+        </p>
+    </article>
+    <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Basic CSS Syntax</u></p>
+    </section>
+    <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <p><b>Basic CSS Syntax</b></p>
+        <p>CSS syntax consists of selectors and declarations. Selectors target HTML elements, and declarations define how those elements should be styled.</p>
+        <ul>
+            <li><b>Selector :</b> This is the HTML element you want to style. For example : `p` targets all paragraph elements.
+                <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items: left; text-align: left;">
+             <p> selector {<br>
+             property: value;<br>
+             }
+              </p>
+             </div>
+             <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items: left; text-align: left;">
+             <p> Example : p {<br>
+             color: blue;<br>
+              font-size: 16px;<br>
+              } 
+              </p>
+             </div>
+             </li>
+             </ul>
+             </article>
+             <article>
+            <ul><li>selector chooses the HTML element(s)</li><li>property is what you want to change</li><li>value is the specific setting for the property</li></ul>
+            <li><b>Declaration Block :</b> This is enclosed in curly braces `{}` and contains one or more declarations.</li>
+            <li><b>Declaration :</b> Each declaration consists of a property and a value, separated by a colon `:`. For example : `color: red;` sets the text color to red.</li></ul>
+            </article>
+            <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Ways to Add CSS</u></p>
+    </section>
+    <article>
+        <p><b>Ways to Add CSS :</b> There are three main ways to apply CSS to an HTML document :</p>
+        <ol>
+            <li><b>Inline CSS :</b> CSS is added directly to an HTML element using the `style` attribute.</li>
+            <ul><li>Inside an HTML tag</li><li>Example: <p style="color:red;">Hello</p></li></ul>
+            <li><b>Internal/Embedded CSS :</b> Inside style in the HTML head.</li>
+            <ul><li>Inside `style` in the HTML head</li>
+            <li>Example : `style`<br>
+           body { background: #f0f0f0; } </ul></li>
+           <li><b>External CSS :</b></li><ul><li>In a separate .css file</li><li>Example :<link rel="stylesheet" href="styles.css"></li></ul>
+           </ol><br>
+           <p>External CSS is best for reuse and easier maintenance.</p>
+           </article>
+           <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Common Selectors</u></p>
+    </section>
+    <article>
+        <ul>
+            <li>Element: p, h1, div</li>
+            <li>Class: .card</li>
+            <li>ID: #header</li>
+            <li>Descendant: nav a</li>
+            <li>Grouping: h1, h2, h3</li><br>
+            <p>#header { background: #333; color: white; }<br>
+            .container { padding: 20px; }</p>
+            </ul>
+            </article>
+            <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Important CSS Concepts</u></p>
+    </section>
+     <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <ul>
+            <li><b>Box Model :</b> Every HTML element is a rectangular box. The box model consists of margins, borders, padding, and the actual content area.</li>
+            <li><b>Specificity :</b> Determines which CSS rule is applied when multiple rules target the same element. Inline styles have the highest specificity, followed by IDs, classes, and then element selectors.</li>
+            <li><b>Cascading :</b> When multiple CSS rules apply to the same element, the rule with the highest specificity takes precedence. If two rules have the same specificity, the one that appears last in the CSS will be applied.</li>
+            <li><b>Responsive Design :</b> CSS techniques that allow web pages to adapt to different screen sizes and devices. This often involves using media queries to apply different styles based on the viewport size.</li>
+            <li><b>Flexbox and Grid :</b> Modern CSS layout modules that provide powerful tools for creating complex and responsive layouts.</li>
+            <li><b>CSS Variables :</b> Custom properties that allow you to store values and reuse them throughout your CSS. They are defined using the `--` prefix and accessed using the `var()` function.</li></ul><br>
+            <p><u><i>Example :</i></u></p>
+          <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+         <p> 
+          div {
+  width: 200px;<br>
+  padding: 10px;<br>
+  border: 1px solid black;<br>
+  margin: 20px;<br>
+}</p>
+</div>
+</article>
+<section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Common Properties</u></p>
+    </section>
+    <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <ul>
+            <li><b>color :</b> Sets the color of the text.</li>
+            <li><b>background-color :</b> Sets the background color of an element.</li>
+            <li><b>font-size :</b> Sets the size of the font.</li>
+            <li><b>font-family :</b> Sets the font family for the text.</li>
+            <li><b>text-align :</b> Sets the horizontal alignment of the text.</li>
+            <li><b>margin :</b> Sets the space around elements.</li>
+            <li><b>padding :</b> Sets the space between the content and the border of an element.</li>
+            <li><b>border :</b> Sets the border around an element.</li>
+            <li><b>width and height :</b> Sets the width and height of an element.</li>
+            <li><b>display :</b> Controls how an element is displayed (block, inline, flex, grid, etc.).</li>
+            <li>Layout: display, position, float, flex, grid</li>
+            <li>Spacing: line-height, letter-spacing</li>
+        </ul>
+        <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+         <p>Example : h1 {<br>
+  color: darkblue;<br>
+  text-align: center;<br>
+}
+    </article>
+    <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Simple Layout Tools</u></p>
+    </section>
+    <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <ul>
+            <li><b>Flexbox :</b> A layout model that allows you to design flexible and responsive layout structures without using float or positioning.</li>
+            <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+                <p>Example :<br>
+                .container {<br>
+  display: flex;<br>
+  justify-content: center;<br>
+  align-items: center;<br>
+}
+</p>
+
+            </div>
+            <li><b>Grid :</b> A powerful layout system that allows you to create complex and responsive grid-based layouts.</li>
+            <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+                <p>Example :<br>
+                .grid {<br>
+  display: grid;<br>
+  grid-template-columns: repeat(3, 1fr);<br>
+  gap: 10px;<br>
+}
+</p>
+            </div>
+        </ul>
+    </article>
+    <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Responsive Design Basics</u></p>
+    </section>
+    <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+        <ul><li>Use relative units: %, em, rem</li>
+        <li>Use media queries to adapt layouts for different screen sizes</li>
+        
+        <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+                <p>Example :<br>
+                    @media (max-width: 600px) <br>
+  body {<br>
+    font-size: 14px;<br>
+  } </p></div></ul><br>
+
+</div><br>
+<p>This makes sites work better on phones and tablets.</p>
+</article>
+<section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Beginner Tips</u></p>
+        </section>
+        <article style="color: black; font-size: medium; font-family: Arial, sans-serif; line-height: 1.6; justify-items: left; text-align: left;">
+            <ul>
+                <li>Start with a mobile-first approach.</li>
+                <li>Use CSS frameworks like Bootstrap for faster development.</li>
+                <li>Test your designs on various devices and screen sizes.</li>
+                <li>Keep your CSS organized and well-commented.</li>
+                <li>Use browser developer tools to debug and experiment with CSS.</li>
+                <li>Avoid using too many IDs for styling; prefer classes</li>
+                <li>Use external CSS files for reuse</li>
+                <li>Start simple: style text, background, spacing first</li>
+            </ul>
+        </article>
+       <section style="color: deeppink; font-style: italic; font-size: larger;">
+        <p><u>Example Starter CSS</u></p>
+        </section> 
+       <div style="color: black; font-size: medium; font-family: Courier New, monospace; line-height: 1.6; justify-items:    left; text-align: left;">
+                <p>Example :<br>
+               body {<br>
+  font-family: Arial, sans-serif;<br>
+  line-height: 1.5;<br>
+  margin: 0;<br>
+  padding: 0;<br><br>
+  background: #f7f7f7;<br>
+  color: #333;<br>
+}<br><br>
+.container {<br>
+  max-width: 960px;<br>
+  margin: 0 auto;<br>
+  padding: 20px;<br>
+}<br><br>
+button {<br>
+  background: #007bff;<br>
+  color: white;<br>
+  border: none;<br>
+  padding: 10px 16px;<br>
+  cursor: pointer;<br<
+}<br><br>
+</p></div>
+<section style="color: deeppink; font-style: italic; font-size: larger;">
+            <p><u>Here You See Important Structures Beneath</u></p><br><br>
+            <img src="/css.png" alt="css structure" height="400">
+            </section><br><br>
+            <div style="display: contents; align-content: end; justify-content: end; font-size: smaller; color: green;">
+    <aside>Here You Might Find Some Useful Resources!</aside>
+</div><br>
+<section style="color: deeppink; font-style: italic; font-size: larger;">
+            <p><u>Here You Might See Important Videos-Provided by Wikipedia</u></p><br><br>
+            <iframe width="560" height="315" src="https://share.google/LYpRjhvX06oqCRtnb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </section> 
+            <footer style="display: flex; flex-direction: column; align-items: center; justify-items: center; color: deeppink; font-size: smaller; font-style: italic;">
+    <p>Copyright &copy; 2024 All rights reserved.</p> 
+</footer>
+<hr>
+    </main>
+</body>
+</html>
+
+
